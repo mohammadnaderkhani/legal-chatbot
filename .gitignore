@@ -1,0 +1,23 @@
+legal-chatbot/
+__pycache__/
+.pytest_cache/
+.env
+data/
+reports/*.png
+reports/*.csv
+.DS_Store
+# Python
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env.*
+!.env.example
+
+# Streamlit
+.streamlit/secrets.toml
